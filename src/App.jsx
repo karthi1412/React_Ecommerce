@@ -19,7 +19,6 @@ function App() {
 
   return (
     <>
-
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
@@ -33,8 +32,7 @@ function App() {
         <Route path="/enroll" element={<Enroll />} />
         <Route path="*" element={<Error />} />
       </Routes>
-      <Footer/>
-      
+      <Footer />
     </>
   )
 }

@@ -416,6 +416,7 @@ function Courses() {
                 </div>
 
             </section>
+            
         </div>
     )
 }

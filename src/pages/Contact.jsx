@@ -224,6 +224,7 @@ function Contact() {
                 </div>
             </section>
         </div>
+        
     )
 }
 

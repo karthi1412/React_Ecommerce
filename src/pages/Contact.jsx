@@ -72,7 +72,6 @@ function Contact() {
     };
 
     return (
-        
         <div>
             <section id="contact" className="contact section">
                 <div className="container aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">

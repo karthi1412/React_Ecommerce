@@ -3,7 +3,6 @@ import React from 'react'
 function Blog() {
     return (
         <div>
-            
             <section id="blog-hero" className="blog-hero section">
 
                 <div className="container aos-init aos-animate" data-aos="fade-up" data-aos-delay="100">
